@@ -1,9 +1,7 @@
 # Changelog
 
-## Unreleased changes since 7.0.22 - 2026-11-20
+## Unreleased changes since 7.0.23 - 2026-11-26
 
 ### ⬆️ Dependency updates
 
-- ⬆️ Update cloudflared to v2026.11.2 @[renovate[bot]](https://github.com/apps/renovate) ([#1123](https://github.com/homeassistant-apps/app-cloudflared/pull/1123))
-- ⬆️ Update ghcr.io/hassio-addons/base Docker tag to v21.0.12 @[renovate[bot]](https://github.com/apps/renovate) ([#1124](https://github.com/homeassistant-apps/app-cloudflared/pull/1124))
-- ⬆️ Update ghcr.io/hassio-addons/base Docker tag to v21.1.0 @[renovate[bot]](https://github.com/apps/renovate) ([#1125](https://github.com/homeassistant-apps/app-cloudflared/pull/1125))
+- ⬆️ Update ghcr.io/hassio-addons/base Docker tag to v21.1.1 @[renovate[bot]](https://github.com/apps/renovate) ([#1126](https://github.com/homeassistant-apps/app-cloudflared/pull/1126))
