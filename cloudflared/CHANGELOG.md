@@ -2,6 +2,10 @@
 
 ## Unreleased changes since 7.0.23 - 2026-11-26
 
+### ✨ New features
+
+- Allow --label in run_parameters [@martincortina](https://github.com/martincortina) ([#1127](https://github.com/homeassistant-apps/app-cloudflared/pull/1127))
+
 ### 🧰 Maintenance
 
 - Use pull_request trigger for PR Labels workflow [@elcajon](https://github.com/elcajon) ([#1130](https://github.com/homeassistant-apps/app-cloudflared/pull/1130))
