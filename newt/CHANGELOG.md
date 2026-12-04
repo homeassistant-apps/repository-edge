@@ -13,3 +13,4 @@
 - ⬆️ Update ghcr.io/hassio-addons/base Docker tag to v21.0.12 @[renovate[bot]](https://github.com/apps/renovate) ([#90](https://github.com/homeassistant-apps/app-newt/pull/90))
 - ⬆️ Update ghcr.io/hassio-addons/base Docker tag to v21.1.0 @[renovate[bot]](https://github.com/apps/renovate) ([#91](https://github.com/homeassistant-apps/app-newt/pull/91))
 - ⬆️ Update ghcr.io/hassio-addons/base Docker tag to v21.1.1 @[renovate[bot]](https://github.com/apps/renovate) ([#92](https://github.com/homeassistant-apps/app-newt/pull/92))
+- ⬆️ Update newt to v1.21.0 @[renovate[bot]](https://github.com/apps/renovate) ([#93](https://github.com/homeassistant-apps/app-newt/pull/93))
