@@ -9,6 +9,11 @@
 ### 🧰 Maintenance
 
 - Use pull_request trigger for PR Labels workflow [@elcajon](https://github.com/elcajon) ([#1130](https://github.com/homeassistant-apps/app-cloudflared/pull/1130))
+- test: isolate shell cases and make setup failures visible [@brenner-bot](https://github.com/brenner-bot) ([#1131](https://github.com/homeassistant-apps/app-cloudflared/pull/1131))
+
+### 📚 Documentation
+
+- test: isolate shell cases and make setup failures visible [@brenner-bot](https://github.com/brenner-bot) ([#1131](https://github.com/homeassistant-apps/app-cloudflared/pull/1131))
 
 ### ⬆️ Dependency updates
 
