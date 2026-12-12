@@ -1,5 +1,5 @@
 name: Newt
-version: 0f9cafc
+version: 6a3c89a
 slug: newt
 description: Tunneling client to connect Home Assistant to Pangolin.
 url: https://github.com/homeassistant-apps/app-newt
