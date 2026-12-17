@@ -20,3 +20,4 @@
 - ⬆️ Update ghcr.io/hassio-addons/base Docker tag to v21.1.1 @[renovate[bot]](https://github.com/apps/renovate) ([#1126](https://github.com/homeassistant-apps/app-cloudflared/pull/1126))
 - ⬆️ Update cloudflared to v2026.12.0 @[renovate[bot]](https://github.com/apps/renovate) ([#1129](https://github.com/homeassistant-apps/app-cloudflared/pull/1129))
 - ⬆️ Update cloudflared to v2026.12.1 @[renovate[bot]](https://github.com/apps/renovate) ([#1135](https://github.com/homeassistant-apps/app-cloudflared/pull/1135))
+- ⬆️ Update cloudflared to v2026.12.2 @[renovate[bot]](https://github.com/apps/renovate) ([#1136](https://github.com/homeassistant-apps/app-cloudflared/pull/1136))
