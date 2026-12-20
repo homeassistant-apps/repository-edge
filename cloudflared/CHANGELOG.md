@@ -21,6 +21,7 @@
 ### 📚 Documentation
 
 - docs: clarify remote tunnel options and catch-all configuration [@brenner-tobias](https://github.com/brenner-tobias) ([#1141](https://github.com/homeassistant-apps/app-cloudflared/pull/1141))
+- docs: add the IPv6 trusted proxy range [@brenner-tobias](https://github.com/brenner-tobias) ([#1145](https://github.com/homeassistant-apps/app-cloudflared/pull/1145))
 
 ### ⬆️ Dependency updates
 
