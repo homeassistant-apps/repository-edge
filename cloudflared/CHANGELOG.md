@@ -2,6 +2,10 @@
 
 ## Unreleased changes since 7.1.0 - 2026-12-17
 
+### ✨ New features
+
+- feat: add a health check so the watchdog restarts a disconnected tunnel [@brenner-tobias](https://github.com/brenner-tobias) ([#1148](https://github.com/homeassistant-apps/app-cloudflared/pull/1148))
+
 ### 🐛 Bug fixes
 
 - fix: keep tunnel credentials out of startup logs [@brenner-bot](https://github.com/brenner-bot) ([#1132](https://github.com/homeassistant-apps/app-cloudflared/pull/1132))
@@ -17,6 +21,7 @@
 ### 🧰 Maintenance
 
 - fix: migrate the s6 user bundle to the supported directory [@brenner-tobias](https://github.com/brenner-tobias) ([#1146](https://github.com/homeassistant-apps/app-cloudflared/pull/1146))
+- build: reuse the dependency layer when startup scripts change [@brenner-tobias](https://github.com/brenner-tobias) ([#1142](https://github.com/homeassistant-apps/app-cloudflared/pull/1142))
 
 ### 📚 Documentation
 
