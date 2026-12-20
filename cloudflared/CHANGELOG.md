@@ -7,11 +7,16 @@
 - fix: keep tunnel credentials out of startup logs [@brenner-bot](https://github.com/brenner-bot) ([#1132](https://github.com/homeassistant-apps/app-cloudflared/pull/1132))
 - fix: preserve spaces in cloudflared run parameters [@brenner-bot](https://github.com/brenner-bot) ([#1134](https://github.com/homeassistant-apps/app-cloudflared/pull/1134))
 - fix: skip backoff after the final Cloudflare API attempt [@brenner-tobias](https://github.com/brenner-tobias) ([#1138](https://github.com/homeassistant-apps/app-cloudflared/pull/1138))
+- fix: wait for DNS before connecting to Cloudflare [@brenner-tobias](https://github.com/brenner-tobias) ([#1147](https://github.com/homeassistant-apps/app-cloudflared/pull/1147))
 
 ### 🚀 Enhancements
 
 - refactor: isolate Home Assistant URL detection and define fallback behavior [@brenner-tobias](https://github.com/brenner-tobias) ([#1139](https://github.com/homeassistant-apps/app-cloudflared/pull/1139))
 - refactor: build local ingress JSON using typed jq arguments [@brenner-tobias](https://github.com/brenner-tobias) ([#1140](https://github.com/homeassistant-apps/app-cloudflared/pull/1140))
+
+### 🧰 Maintenance
+
+- fix: migrate the s6 user bundle to the supported directory [@brenner-tobias](https://github.com/brenner-tobias) ([#1146](https://github.com/homeassistant-apps/app-cloudflared/pull/1146))
 
 ### 📚 Documentation
 
