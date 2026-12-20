@@ -21,3 +21,7 @@
 ### 📚 Documentation
 
 - docs: clarify remote tunnel options and catch-all configuration [@brenner-tobias](https://github.com/brenner-tobias) ([#1141](https://github.com/homeassistant-apps/app-cloudflared/pull/1141))
+
+### ⬆️ Dependency updates
+
+- ⬆️ Update ghcr.io/hassio-addons/base Docker tag to v22 @[renovate[bot]](https://github.com/apps/renovate) ([#1149](https://github.com/homeassistant-apps/app-cloudflared/pull/1149))
