@@ -12,3 +12,7 @@
 
 - refactor: isolate Home Assistant URL detection and define fallback behavior [@brenner-tobias](https://github.com/brenner-tobias) ([#1139](https://github.com/homeassistant-apps/app-cloudflared/pull/1139))
 - refactor: build local ingress JSON using typed jq arguments [@brenner-tobias](https://github.com/brenner-tobias) ([#1140](https://github.com/homeassistant-apps/app-cloudflared/pull/1140))
+
+### 📚 Documentation
+
+- docs: clarify remote tunnel options and catch-all configuration [@brenner-tobias](https://github.com/brenner-tobias) ([#1141](https://github.com/homeassistant-apps/app-cloudflared/pull/1141))
