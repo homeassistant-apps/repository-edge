@@ -12,6 +12,7 @@
 - fix: preserve spaces in cloudflared run parameters [@brenner-bot](https://github.com/brenner-bot) ([#1134](https://github.com/homeassistant-apps/app-cloudflared/pull/1134))
 - fix: skip backoff after the final Cloudflare API attempt [@brenner-tobias](https://github.com/brenner-tobias) ([#1138](https://github.com/homeassistant-apps/app-cloudflared/pull/1138))
 - fix: wait for DNS before connecting to Cloudflare [@brenner-tobias](https://github.com/brenner-tobias) ([#1147](https://github.com/homeassistant-apps/app-cloudflared/pull/1147))
+- fix: recover missing local tunnel credentials [@brenner-tobias](https://github.com/brenner-tobias) ([#1152](https://github.com/homeassistant-apps/app-cloudflared/pull/1152))
 
 ### 🚀 Enhancements
 
