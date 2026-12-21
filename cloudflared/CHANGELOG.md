@@ -23,6 +23,7 @@
 - fix: migrate the s6 user bundle to the supported directory [@brenner-tobias](https://github.com/brenner-tobias) ([#1146](https://github.com/homeassistant-apps/app-cloudflared/pull/1146))
 - build: reuse the dependency layer when startup scripts change [@brenner-tobias](https://github.com/brenner-tobias) ([#1142](https://github.com/homeassistant-apps/app-cloudflared/pull/1142))
 - ci: check formatting without writing and remove unused workflow wiring [@brenner-tobias](https://github.com/brenner-tobias) ([#1143](https://github.com/homeassistant-apps/app-cloudflared/pull/1143))
+- ci: publish edge images only from the commit CI tested [@brenner-tobias](https://github.com/brenner-tobias) ([#1144](https://github.com/homeassistant-apps/app-cloudflared/pull/1144))
 
 ### 📚 Documentation
 
