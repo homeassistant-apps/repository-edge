@@ -13,12 +13,14 @@
 - fix: skip backoff after the final Cloudflare API attempt [@brenner-tobias](https://github.com/brenner-tobias) ([#1138](https://github.com/homeassistant-apps/app-cloudflared/pull/1138))
 - fix: wait for DNS before connecting to Cloudflare [@brenner-tobias](https://github.com/brenner-tobias) ([#1147](https://github.com/homeassistant-apps/app-cloudflared/pull/1147))
 - fix: recover missing local tunnel credentials [@brenner-tobias](https://github.com/brenner-tobias) ([#1152](https://github.com/homeassistant-apps/app-cloudflared/pull/1152))
+- fix: report Cloudflare login failures clearly [@brenner-tobias](https://github.com/brenner-tobias) ([#1153](https://github.com/homeassistant-apps/app-cloudflared/pull/1153))
 
 ### 🚀 Enhancements
 
 - refactor: isolate Home Assistant URL detection and define fallback behavior [@brenner-tobias](https://github.com/brenner-tobias) ([#1139](https://github.com/homeassistant-apps/app-cloudflared/pull/1139))
 - refactor: build local ingress JSON using typed jq arguments [@brenner-tobias](https://github.com/brenner-tobias) ([#1140](https://github.com/homeassistant-apps/app-cloudflared/pull/1140))
 - enhancement: warn about missing Home Assistant proxy settings [@brenner-tobias](https://github.com/brenner-tobias) ([#1151](https://github.com/homeassistant-apps/app-cloudflared/pull/1151))
+- enhancement: list ignored routing options for remote tunnels [@brenner-tobias](https://github.com/brenner-tobias) ([#1154](https://github.com/homeassistant-apps/app-cloudflared/pull/1154))
 
 ### 🧰 Maintenance
 
