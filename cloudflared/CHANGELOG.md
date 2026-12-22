@@ -42,6 +42,7 @@
 - docs: add the IPv6 trusted proxy range [@brenner-tobias](https://github.com/brenner-tobias) ([#1145](https://github.com/homeassistant-apps/app-cloudflared/pull/1145))
 - docs: fix typos, outdated names and option lists [@brenner-tobias](https://github.com/brenner-tobias) ([#1157](https://github.com/homeassistant-apps/app-cloudflared/pull/1157))
 - Ask to remove secrets from issue reports [@brenner-tobias](https://github.com/brenner-tobias) ([#1165](https://github.com/homeassistant-apps/app-cloudflared/pull/1165))
+- Link to the license instead of copying it [@brenner-tobias](https://github.com/brenner-tobias) ([#1166](https://github.com/homeassistant-apps/app-cloudflared/pull/1166))
 
 ### ⬆️ Dependency updates
 
