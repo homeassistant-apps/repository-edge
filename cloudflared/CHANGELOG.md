@@ -34,12 +34,14 @@
 - ci: check formatting without writing and remove unused workflow wiring [@brenner-tobias](https://github.com/brenner-tobias) ([#1143](https://github.com/homeassistant-apps/app-cloudflared/pull/1143))
 - ci: publish edge images only from the commit CI tested [@brenner-tobias](https://github.com/brenner-tobias) ([#1144](https://github.com/homeassistant-apps/app-cloudflared/pull/1144))
 - ci: ShellCheck the health check script [@brenner-tobias](https://github.com/brenner-tobias) ([#1158](https://github.com/homeassistant-apps/app-cloudflared/pull/1158))
+- Verify the cloudflared binary against pinned checksums [@brenner-tobias](https://github.com/brenner-tobias) ([#1164](https://github.com/homeassistant-apps/app-cloudflared/pull/1164))
 
 ### 📚 Documentation
 
 - docs: clarify remote tunnel options and catch-all configuration [@brenner-tobias](https://github.com/brenner-tobias) ([#1141](https://github.com/homeassistant-apps/app-cloudflared/pull/1141))
 - docs: add the IPv6 trusted proxy range [@brenner-tobias](https://github.com/brenner-tobias) ([#1145](https://github.com/homeassistant-apps/app-cloudflared/pull/1145))
 - docs: fix typos, outdated names and option lists [@brenner-tobias](https://github.com/brenner-tobias) ([#1157](https://github.com/homeassistant-apps/app-cloudflared/pull/1157))
+- Ask to remove secrets from issue reports [@brenner-tobias](https://github.com/brenner-tobias) ([#1165](https://github.com/homeassistant-apps/app-cloudflared/pull/1165))
 
 ### ⬆️ Dependency updates
 
