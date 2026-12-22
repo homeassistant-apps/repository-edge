@@ -106,10 +106,10 @@ LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
 OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
 
-[addon-cloudflared]: https://github.com/homeassistant-apps/app-cloudflared/tree/3c7fc2d
-[addon-doc-cloudflared]: https://github.com/homeassistant-apps/app-cloudflared/blob/3c7fc2d/README.md
+[addon-cloudflared]: https://github.com/homeassistant-apps/app-cloudflared/tree/9e9ac91
+[addon-doc-cloudflared]: https://github.com/homeassistant-apps/app-cloudflared/blob/9e9ac91/README.md
 [cloudflared-issue]: https://github.com/homeassistant-apps/app-cloudflared/issues
-[cloudflared-version-shield]: https://img.shields.io/badge/version-3c7fc2d-blue.svg
+[cloudflared-version-shield]: https://img.shields.io/badge/version-9e9ac91-blue.svg
 [cloudflared-aarch64-shield]: https://img.shields.io/badge/aarch64-yes-green.svg
 [cloudflared-amd64-shield]: https://img.shields.io/badge/amd64-yes-green.svg
 [addon-newt]: https://github.com/homeassistant-apps/app-newt/tree/53365f3

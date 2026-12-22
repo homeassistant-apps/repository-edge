@@ -21,6 +21,8 @@
 - refactor: build local ingress JSON using typed jq arguments [@brenner-tobias](https://github.com/brenner-tobias) ([#1140](https://github.com/homeassistant-apps/app-cloudflared/pull/1140))
 - enhancement: warn about missing Home Assistant proxy settings [@brenner-tobias](https://github.com/brenner-tobias) ([#1151](https://github.com/homeassistant-apps/app-cloudflared/pull/1151))
 - enhancement: list ignored routing options for remote tunnels [@brenner-tobias](https://github.com/brenner-tobias) ([#1154](https://github.com/homeassistant-apps/app-cloudflared/pull/1154))
+- test: share shell test helpers [@brenner-tobias](https://github.com/brenner-tobias) ([#1159](https://github.com/homeassistant-apps/app-cloudflared/pull/1159))
+- refactor: simplify startup scripts [@brenner-tobias](https://github.com/brenner-tobias) ([#1160](https://github.com/homeassistant-apps/app-cloudflared/pull/1160))
 
 ### 🧰 Maintenance
 
