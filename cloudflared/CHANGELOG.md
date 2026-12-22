@@ -14,6 +14,8 @@
 - fix: wait for DNS before connecting to Cloudflare [@brenner-tobias](https://github.com/brenner-tobias) ([#1147](https://github.com/homeassistant-apps/app-cloudflared/pull/1147))
 - fix: recover missing local tunnel credentials [@brenner-tobias](https://github.com/brenner-tobias) ([#1152](https://github.com/homeassistant-apps/app-cloudflared/pull/1152))
 - fix: report Cloudflare login failures clearly [@brenner-tobias](https://github.com/brenner-tobias) ([#1153](https://github.com/homeassistant-apps/app-cloudflared/pull/1153))
+- Accept trusted proxy ranges that contain the app networks [@brenner-tobias](https://github.com/brenner-tobias) ([#1161](https://github.com/homeassistant-apps/app-cloudflared/pull/1161))
+- Recover a tunnel created by a failed create attempt [@brenner-tobias](https://github.com/brenner-tobias) ([#1162](https://github.com/homeassistant-apps/app-cloudflared/pull/1162))
 
 ### 🚀 Enhancements
 
