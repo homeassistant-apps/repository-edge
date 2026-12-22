@@ -16,6 +16,7 @@
 - fix: report Cloudflare login failures clearly [@brenner-tobias](https://github.com/brenner-tobias) ([#1153](https://github.com/homeassistant-apps/app-cloudflared/pull/1153))
 - Accept trusted proxy ranges that contain the app networks [@brenner-tobias](https://github.com/brenner-tobias) ([#1161](https://github.com/homeassistant-apps/app-cloudflared/pull/1161))
 - Recover a tunnel created by a failed create attempt [@brenner-tobias](https://github.com/brenner-tobias) ([#1162](https://github.com/homeassistant-apps/app-cloudflared/pull/1162))
+- Reject duplicate route hostnames [@brenner-tobias](https://github.com/brenner-tobias) ([#1163](https://github.com/homeassistant-apps/app-cloudflared/pull/1163))
 
 ### 🚀 Enhancements
 
