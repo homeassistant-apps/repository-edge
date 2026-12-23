@@ -1,6 +1,6 @@
 # Changelog
 
-## Unreleased changes since 1.0.13 - 2026-12-12
+## 1.0.14 - 2026-12-23
 
 ### 🚀 Enhancements
 
