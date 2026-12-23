@@ -5,6 +5,7 @@
 ### ✨ New features
 
 - feat: add a health check so the watchdog restarts a disconnected tunnel [@brenner-tobias](https://github.com/brenner-tobias) ([#1148](https://github.com/homeassistant-apps/app-cloudflared/pull/1148))
+- cloudflared: support Home Assistant secrets for tunnel tokens [@brenner-tobias](https://github.com/brenner-tobias) ([#1167](https://github.com/homeassistant-apps/app-cloudflared/pull/1167))
 
 ### 🐛 Bug fixes
 
