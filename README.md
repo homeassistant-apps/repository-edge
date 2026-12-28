@@ -112,10 +112,10 @@ SOFTWARE.
 [cloudflared-version-shield]: https://img.shields.io/badge/version-666d44a-blue.svg
 [cloudflared-aarch64-shield]: https://img.shields.io/badge/aarch64-yes-green.svg
 [cloudflared-amd64-shield]: https://img.shields.io/badge/amd64-yes-green.svg
-[addon-newt]: https://github.com/homeassistant-apps/app-newt/tree/v1.0.14
-[addon-doc-newt]: https://github.com/homeassistant-apps/app-newt/blob/v1.0.14/README.md
+[addon-newt]: https://github.com/homeassistant-apps/app-newt/tree/4f4fcb8
+[addon-doc-newt]: https://github.com/homeassistant-apps/app-newt/blob/4f4fcb8/README.md
 [newt-issue]: https://github.com/homeassistant-apps/app-newt/issues
-[newt-version-shield]: https://img.shields.io/badge/version-v1.0.14-blue.svg
+[newt-version-shield]: https://img.shields.io/badge/version-4f4fcb8-blue.svg
 [newt-aarch64-shield]: https://img.shields.io/badge/aarch64-yes-green.svg
 [newt-amd64-shield]: https://img.shields.io/badge/amd64-yes-green.svg
 [gitlabci-shield]: https://gitlab.com/homeassistant-apps/repository-edge/badges/master/pipeline.svg
