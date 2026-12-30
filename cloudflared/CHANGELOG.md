@@ -13,3 +13,4 @@
 ### ⬆️ Dependency updates
 
 - ⬆️ Update creyD/prettier_action action to v4.7.0 @[renovate[bot]](https://github.com/apps/renovate) ([#1172](https://github.com/homeassistant-apps/app-cloudflared/pull/1172))
+- ⬆️ Update ghcr.io/hassio-addons/base Docker tag to v22.0.1 @[renovate[bot]](https://github.com/apps/renovate) ([#1174](https://github.com/homeassistant-apps/app-cloudflared/pull/1174))
